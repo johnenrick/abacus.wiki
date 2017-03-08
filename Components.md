@@ -8,7 +8,7 @@ A component used to display data from api in table form. It has the following be
 * Modify row
 
 ###Props
-**:FILTER** _Array_ Contains the settings for the filter  
+**:FILTER_SETTING** _Array_ Contains the settings for the filter  
 _snippet:_ tblfltr
 ```
 filterSetting : [{
@@ -17,7 +17,7 @@ filterSetting : [{
 }]
 ```
 
-**:COLUMN** _Array_  Contains of columns and its settings in the table  
+**:COLUMN_SETTING** _Array_  Contains of columns and its settings in the table  
 _snippet:_ tblcol
 ```
 columnSetting : [
