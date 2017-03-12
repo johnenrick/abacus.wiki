@@ -1,2 +1,2 @@
 **Development**  
-**[Components](https://github.com/johnenrickplenos/abacus/wiki/Components)**
+* **[Components](https://github.com/johnenrickplenos/abacus/wiki/Components)**
