@@ -5,9 +5,9 @@ Components are _vue-components_ that acts as a plug in that can be used in diffe
 Common Module Component is a component that commonly used in different modules. It component groups the **Table Component** and **Form Component**. It handles the communication between this two components.
 ###How to use
 Common Module has accepts five configuration objects:  
-* **form_setting** see (Form Component)
+* **form_setting** see (Form Setting)[]
 * **form_input_setting**  ()
-* **column_setting** see (Table Component)[https://github.com/johnenrickplenos/abacus/wiki/Components#]
+* **column_setting** see (Table Component)[https://github.com/johnenrickplenos/abacus/wiki/Components#column_setting]
 * **api**
 * **filter_setting**_(optional)_
 
@@ -18,8 +18,9 @@ A component used to display data from api in table form. It has the following be
 * Modify row
 
 ###Props
-###FILTER_SETTING 
-_Array_ Contains the settings for the filter  
+###FILTER_SETTING
+_Array_  
+Contains the settings for the filter  
 _snippet:_ tblfltr
 ```
 filterSetting : [{
@@ -28,7 +29,9 @@ filterSetting : [{
 }]
 ```
 
-**:COLUMN_SETTING** _Array_  Contains of columns and its settings in the table  
+###COLUMN_SETTING
+_Array_  
+Contains of columns and its settings in the table  
 _snippet:_ tblcol
 ```
 columnSetting : [
@@ -48,6 +51,7 @@ columnSetting : [
 |sub| | | Column Setting Object| Contain column object list for sub column|
 ##Form Configuration
 Form configuration has two parts: Form setting, and formInputSetting
+
 ###Form Setting
 It contains information about the form. So far, it is only used for the title
 ```javascript
