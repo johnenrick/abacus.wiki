@@ -5,11 +5,11 @@ Components are _vue-components_ that acts as a plug in that can be used in diffe
 Common Module Component is a component that commonly used in different modules. It component groups the **Table Component** and **Form Component**. It handles the communication between this two components.
 ###How to use
 Common Module has accepts five configuration objects:  
-* **form_setting** see (Form Setting)[https://github.com/johnenrickplenos/abacus/wiki/Components#form_setting]
-* **form_input_setting** (Form Input Setting)[https://github.com/johnenrickplenos/abacus/wiki/Components#form_input_setting]
-* **column_setting** see (Table Component)[https://github.com/johnenrickplenos/abacus/wiki/Components#column_setting]
+* **form_setting** see [Form Setting](https://github.com/johnenrickplenos/abacus/wiki/Components#form_setting)
+* **form_input_setting** [Form Input Setting](https://github.com/johnenrickplenos/abacus/wiki/Components#form_input_setting)
+* **column_setting** see [Table Component](https://github.com/johnenrickplenos/abacus/wiki/Components#column_setting)
 * **api** the api controller in underscore case
-* **filter_setting**_(optional)_ see (Filter Setting)[https://github.com/johnenrickplenos/abacus/wiki/Components#filter_setting]
+* **filter_setting**_(optional)_ see [Filter Setting](https://github.com/johnenrickplenos/abacus/wiki/Components#filter_setting)
 
 ##Table
 A component used to display data from api in table form. It has the following behavior:  
