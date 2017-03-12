@@ -5,11 +5,11 @@ Components are _vue-components_ that acts as a plug in that can be used in diffe
 Common Module Component is a component that commonly used in different modules. It component groups the **Table Component** and **Form Component**. It handles the communication between this two components.
 ###How to use
 Common Module has accepts five configuration objects:  
-* **form_setting** see (Form Setting)[]
-* **form_input_setting**  ()
+* **form_setting** see (Form Setting)[https://github.com/johnenrickplenos/abacus/wiki/Components#form_setting]
+* **form_input_setting** (Form Input Setting)[https://github.com/johnenrickplenos/abacus/wiki/Components#form_input_setting]
 * **column_setting** see (Table Component)[https://github.com/johnenrickplenos/abacus/wiki/Components#column_setting]
-* **api**
-* **filter_setting**_(optional)_
+* **api** the api controller in underscore case
+* **filter_setting**_(optional)_ see (Filter Setting)[https://github.com/johnenrickplenos/abacus/wiki/Components#filter_setting]
 
 ##Table
 A component used to display data from api in table form. It has the following behavior:  
@@ -52,14 +52,14 @@ columnSetting : [
 ##Form Configuration
 Form configuration has two parts: Form setting, and formInputSetting
 
-###Form Setting
+###FORM_SETTING
 It contains information about the form. So far, it is only used for the title
 ```javascript
 formSetting :{
     title : "Product Detail"
 },
 ```
-###Form Input Setting
+###FORM_INPUT_SETTING
 It is an object which contains the settings of each field in the form. The key of each object is the db_name. A setting doesn't need to have an option but need to have an object. e.g. _db_name = {}_
 ```
 db_name = {[options]}
